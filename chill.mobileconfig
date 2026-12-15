@@ -2,59 +2,57 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>PayloadDisplayName</key>
+	<string>Chill•Mod LocketGold + YouTube (Lite)</string>
+	<key>PayloadDescription</key>
+	<string>Bản Locket và YouTube . Có thể gỡ trong Cài đặt.</string>
+	<key>PayloadIdentifier</key>
+	<string>com.anhtu.locketgold.ultra.vip.duckdns</string>
+	<key>PayloadOrganization</key>
+	<string>Telegram : t.m/share_ioss</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>7C2E4F91-1B8A-4567-9ABC-DEF012345678</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
 	<key>PayloadContent</key>
 	<array>
 		<dict>
-			<key>PayloadCertificateFileName</key>
-			<string>LocketGoldCA.cer</string>
-			<key>PayloadContent</key>
-			<data>MIIDUjCCAjqgAwIBAgIUHiZNwH8eb1sxz84sR589OlTHTk0wDQYJKoZIhvcNAQELBQAwQTELMAkGA1UEBhMCVk4xGTAXBgNVBAoMEExvY2tldCBHb2xkIFRlYW0xFzAVBgNVBAMMDkxvY2tldCBHb2xkIENBMB4XDTI2MTAxMjEwMTcxM1oXDTM2MTAxMDEwMTcxM1owQTELMAkGA1UEBhMCVk4xGTAXBgNVBAoMEExvY2tldCBHb2xkIFRlYW0xFzAVBgNVBAMMDkxvY2tldCBHb2xkIENBMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAt3bYSHQ0xFI0bNM+6UneHRUNdXZKAf+oWbfYP3ahQeLbf3CJCP5IvKIEZSPOM8lkstqp5cfH+zuejQuu9iuO46SlktNugJde/qnRwhZG2xXTW7Ck4EONHACbyq+mDBbLH0YgnlUEAHSQDWVEvPlNXypK13DZoq3WBPTEUXW/XvLvIelGhunkE2nHzTzR6SSpCnefTrgAkt1AFDWxX5nZane/1cX3pnKnG1EXK5ZBcUyHzr0MiHFdu9E7pyTFCI3E7e91QsOjxgt+49Dm3hA3y8y1ZkDOGIx2pbikcN4pvg1dzhktwSE4Ep0n/oPSoSqFKWTScQRun7jHLCaXzmL5sQIDAQABo0IwQDAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNVHQ4EFgQU8nePq8Sz7JWDRSYc3H2V61BZAUcwDQYJKoZIhvcNAQELBQADggEBAFcBGAogR+byNpHCsT+rbp6Y5nc6QqXUsI788HlN7xiGSWdvbfVF7addbHKm4okCllXQT+eGAg5pit2vNvXcty5rlEfj99izYwvORTRoS/CCLtu4dLgqP/wt9JIiSZ+g+P+bDtyq2HLbCc9kc24QWooE5iPtUkGXPLr4rnM3ef6TKsW4mZkgK7QIZhR3wd8rkg2FFzej1yDSgEw/70QNXAomlwSLW1nlzIkHYIUtR+ZyWQs8DFK+fgspcrbMpfa7YQBNuT1OGQH5dyWqquMZIDeQhNDvXKOKDyfhyJd4Ygi7VXAR/rAZjQlf/FZKnm2iOzVJHN/QVGMxQIl38TcFg08=</data>
-			<key>PayloadDisplayName</key>
-			<string>Chill Locket Gold CA</string>
-			<key>PayloadIdentifier</key>
-			<string>com.locketgold.exclusive.ca</string>
 			<key>PayloadType</key>
-			<string>com.apple.security.root</string>
-			<key>PayloadUUID</key>
-			<string>B2E8D93C-45AF-492B-A983-6D7E9F8A1B23</string>
+			<string>com.apple.dnsSettings.managed</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-		</dict>
-		<dict>
+			<key>PayloadIdentifier</key>
+			<string>com.anhtu.locketgold.ultra.vip.doh</string>
+			<key>PayloadUUID</key>
+			<string>3D8E2A15-6C4F-4E90-B123-56789ABCDEF0</string>
+			<key>PayloadDisplayName</key>
+			<string>Locket + YouTube DNS (12 Domains)</string>
+			<key>PayloadDescription</key>
+			<string>Split DNS chỉ áp dụng cho Locket và YouTube.</string>
 			<key>DNSSettings</key>
 			<dict>
 				<key>DNSProtocol</key>
 				<string>HTTPS</string>
 				<key>ServerURL</key>
-				<string>https://manhlocket.click/dns-query</string>
+				<string>https://nguyenngocanhtu.duckdns.org/dns-query</string>
 				<key>SupplementalMatchDomains</key>
 				<array>
-					<!-- Locket (Giữ nguyên bản gốc) -->
-					<string>api.locketcamera.com</string>
+					<string>locketcamera.com</string>
+					<string>us-central1-locket-4252a.cloudfunctions.net</string>
 					<string>revenuecat.com</string>
-					<string>api.revenuecat.com</string>
-					<string>app.revenuecat.com</string>
-					<string>e.revenuecat.com</string>
+					<string>rc-backup.com</string>
 					<string>firebaseremoteconfig.googleapis.com</string>
 					<string>firebaseremoteconfigrealtime.googleapis.com</string>
 					<string>firebaselogging.googleapis.com</string>
-					<string>adsbynimbus.com</string>
-					<string>locketlabs-locketcamera.adsbynimbus.com</string>
-					<string>us-central1-locket-4252a.cloudfunctions.net</string>
-					<!-- YouTube & Quảng cáo YouTube -->
+					<string>firebaselogging-pa.googleapis.com</string>
 					<string>youtubei.googleapis.com</string>
 					<string>googlevideo.com</string>
 					<string>ads.youtube.com</string>
 					<string>ad.youtube.com</string>
-					<string>googlesyndication.com</string>
-					<string>doubleclick.net</string>
-					<string>googleadservices.com</string>
-					<string>adservice.google.com</string>
-					<string>adservice.google.com.vn</string>
-					<string>2mdn.net</string>
-					<string>pagead.l.google.com</string>
-					<string>admob.com</string>
-					<string>imasdk.googleapis.com</string>
 				</array>
 			</dict>
 			<key>OnDemandRules</key>
@@ -62,51 +60,67 @@
 				<dict>
 					<key>Action</key>
 					<string>Connect</string>
-					<key>InterfaceTypeMatch</key>
-					<string>WiFi</string>
-				</dict>
-				<dict>
-					<key>Action</key>
-					<string>Connect</string>
-					<key>InterfaceTypeMatch</key>
-					<string>Cellular</string>
-				</dict>
-				<dict>
-					<key>Action</key>
-					<string>Connect</string>
 				</dict>
 			</array>
-			<key>PayloadDescription</key>
-			<string>DNS DoH Chuyên dụng kích hoạt Locket Gold và định tuyến YouTube</string>
-			<key>PayloadDisplayName</key>
-			<string>Locket Gold DNS</string>
-			<key>PayloadIdentifier</key>
-			<string>com.locketgold.exclusive.dns</string>
+		</dict>
+		<dict>
 			<key>PayloadType</key>
-			<string>com.apple.dnsSettings.managed</string>
-			<key>PayloadUUID</key>
-			<string>C3F9EA4D-56BA-4A3C-BA94-7E8F0A9B2C34</string>
+			<string>com.apple.security.root</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-			<key>ProhibitDisablement</key>
-			<false/>
+			<key>PayloadIdentifier</key>
+			<string>com.anhtu.locketgold.ultra.vip.ca</string>
+			<key>PayloadUUID</key>
+			<string>8F4C2B1A-6D3E-4A90-9C17-2B5E7A0D4F61</string>
+			<key>PayloadDisplayName</key>
+			<string>Locket Gold Root CA</string>
+			<key>PayloadDescription</key>
+			<string>Vào Cài đặt & GT ; Cài đặt chung & GT ; Giới thiệu &gt; Cài đặt tin cậy chứng nhận và bật xanh Locket Gold Root CA.</string>
+			<key>PayloadContent</key>
+			<data>
+			MIIGHzCCBAegAwIBAgIUALzAI3tXawKaBWdssuD0UaEEqBYwDQYJ
+			KoZIhvcNAQELBQAwgZYxCzAJBgNVBAYTAlZOMRIwEAYDVQQIDAlI
+			b0NoaU1pbmgxEjAQBgNVBAcMCUhvQ2hpTWluaDEhMB8GA1UECgwY
+			S2F6ZUxBQiBTdXByZW1lIFNlY3VyaXR5MRYwFAYDVQQLDA1BcHBs
+			ZSBSb290IENBMSQwIgYDVQQDDBtLYXplTEFCIExvY2tldCBHb2xk
+			IFJvb3QgQ0EwHhcNMjYxMTI3MjA1NDA2WhcNMzYxMTI0MjA1NDA2
+			WjCBljELMAkGA1UEBhMCVk4xEjAQBgNVBAgMCUhvQ2hpTWluaDES
+			MBAGA1UEBwwJSG9DaGlNaW5oMSEwHwYDVQQKDBhLYXplTEFCIFN1
+			cHJlbWUgU2VjdXJpdHkxFjAUBgNVBAsMDUFwcGxlIFJvb3QgQ0Ex
+			JDAiBgNVBAMMG0themVMQUIgTG9ja2V0IEdvbGQgUm9vdCBDQTCC
+			AiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIBANXwOrdMmAwx
+			w6MbJuz1+dYuMgTUWnqUSt73JHM4WmfAxrDiPHJIxa4qYPq6FkD7
+			fgQzPnSvCsBPa4UpsfJ1kxfOw9UeYBrSjOx1AhzJTZ3QaSO++Aa/
+			xyldFx6nCl+ci4JUM0nP9vHQHh9tsWDs0ytZKfjAv/Tqz4mZu26v
+			Rpj6xc/sX8ZKtHHdc09vvb7TA1hL2XY9p9YatzLszbUYa0FlQbaw
+			C/68DusvVIAy2lcp7Rj0Y9hoZguimQzrWWf8POdK1A1/xcOebePu
+			piqfgSACG2276S1E0678FyFe//MHFvnqE+I+vOs7knNens4rxUFT
+			OMxdooBN3gm4fV01MBB+E6QUE5J3eoCOkEYbHjmzdfKxbaRMg0r2
+			6YXCAYz0wVvGsiyio+dAWfSe9IrrH8paq3k1NfW6LZbMr8MDR76K
+			vjtT37yYVifAzVTrptETzfYVIYmUQApOwHqB4/9Dhofbswnf3HMw
+			MO3PPPqfewD7NNUT3Tg0dUs8eTcylmYdvba5Alwdt3KRjq156tSp
+			q3gPVV6louvIJ7SQdbjnZWUaBBxMKvVU7PekkpH+1v2+z+597aRC
+			Vvd6MW3tMDhdMQBnKGgZTfvOFBxWeQIWThav76ngBGf6BhOChTPs
+			7aL1UI393jj3fQuET08KQprJvwl8fQOnoW0nq8PxUeXqttG7AgMB
+			AAGjYzBhMB0GA1UdDgQWBBTUrF+0xgzwspahXzt8cBehoCxb1DAf
+			BgNVHSMEGDAWgBTUrF+0xgzwspahXzt8cBehoCxb1DAPBgNVHRMB
+			Af8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjANBgkqhkiG9w0BAQsF
+			AAOCAgEApG5xAH/6D7ajkcqyH1GC3s9QTvol9eiHGICt8tSSM9nZ
+			TxDwDr1NCVirSwqGx3sOQkOgqXQAcK1mxgkBgdEPVXQ+6uXvytmH
+			aG5uxSVL7pC2032B16IACPTCGPI3vMYIyNbc3TT1HbYafJqCrPJT
+			Ys3SyyqAh6P4epMqbOtI72DaYCuEKf4iD5yQEMKmHTNDaY6qYy5g
+			ZKJ2HBUVfQLj8rFpf0SSGV1BB+ZvAZ2B5MbQ7YNYnQ/AWV1ZaY56
+			1V86aouLCCLUBhWQcs3NN9Exqcq/WEtLHyrD3AwPATQ09x4PEvAl
+			/Y7XmyLLPqChFlvBcldQ3n+IEtoIudVbeLyy4vklDc7bLYXwObC6
+			Tx1DTPNsUK2WRXJ85ugkIKz+WvqmNY2OJlX2SaTuE3H/q5nPLKAu
+			DXYCGcpUhBuGf/vM28DoP5TNnMzZOq7neUSS++umnH9aMSCI/dHQ
+			ZlrTYrGxmcLtviLX6ROIGOK0L87yKsrKZvXlAtxGVQSkAgjI/RZg
+			QA7umR/I8wNHvfRhIGyHMc0hiUReSal/fhfl5jBgAUODx0oDS0Qb
+			c7zsEwxNMqW6zxYDd64Res5ALv8jFoQ1M7CidhSLa0P6vFKVN2BO
+			hwtaiR7GW899mtRedqNKxUsfRhOWOkF7liUaAk0+r+PJ4Dy1Z7hx
+			C5sZC+q1EbChQN0=
+			</data>
 		</dict>
 	</array>
-	<key>PayloadDescription</key>
-	<string>DNS Mở Khoá Tính Năng Locket Gold + YouTube</string>
-	<key>PayloadDisplayName</key>
-	<string>Locket Gold Chill Pro</string>
-	<key>PayloadIdentifier</key>
-	<string>com.locketgold.exclusive.config</string>
-	<key>PayloadOrganization</key>
-	<string>Telegram: t.me/share_ioss</string>
-	<key>PayloadRemovalDisallowed</key>
-	<false/>
-	<key>PayloadType</key>
-	<string>Configuration</string>
-	<key>PayloadUUID</key>
-	<string>A1F7C82B-349E-481A-9872-5C6D8E7F0A12</string>
-	<key>PayloadVersion</key>
-	<integer>1</integer>
 </dict>
 </plist>
