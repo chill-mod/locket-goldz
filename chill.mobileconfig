@@ -21,18 +21,6 @@
 			<integer>1</integer>
 		</dict>
 		<dict>
-			<key>PayloadType</key>
-			<string>com.apple.dnsSettings.managed</string>
-			<key>PayloadVersion</key>
-			<integer>1</integer>
-			<key>PayloadIdentifier</key>
-			<string>com.locketgold.exclusive.dns</string>
-			<key>PayloadUUID</key>
-			<string>C3F9EA4D-56BA-4A3C-BA94-7E8F0A9B2C34</string>
-			<key>PayloadDisplayName</key>
-			<string>Locket Gold DNS</string>
-			<key>PayloadDescription</key>
-			<string>DNS DoH Chuyên dụng kích hoạt Locket Gold, kèm định tuyến YouTube và Spotify</string>
 			<key>DNSSettings</key>
 			<dict>
 				<key>DNSProtocol</key>
@@ -67,7 +55,7 @@
 					<string>pagead.l.google.com</string>
 					<string>admob.com</string>
 					<string>imasdk.googleapis.com</string>
-		   </array>
+				</array>
 			</dict>
 			<key>OnDemandRules</key>
 			<array>
@@ -88,6 +76,18 @@
 					<string>Connect</string>
 				</dict>
 			</array>
+			<key>PayloadDescription</key>
+			<string>DNS DoH Chuyên dụng kích hoạt Locket Gold và định tuyến YouTube</string>
+			<key>PayloadDisplayName</key>
+			<string>Locket Gold DNS</string>
+			<key>PayloadIdentifier</key>
+			<string>com.locketgold.exclusive.dns</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>C3F9EA4D-56BA-4A3C-BA94-7E8F0A9B2C34</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
 			<key>ProhibitDisablement</key>
 			<false/>
 		</dict>
@@ -99,7 +99,7 @@
 	<key>PayloadIdentifier</key>
 	<string>com.locketgold.exclusive.config</string>
 	<key>PayloadOrganization</key>
-	<string>Telegram: t.me/@share_ioss</string>
+	<string>Telegram: t.me/share_ioss</string>
 	<key>PayloadRemovalDisallowed</key>
 	<false/>
 	<key>PayloadType</key>
