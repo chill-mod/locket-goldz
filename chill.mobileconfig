@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
 	<key>PayloadDisplayName</key>
-	<string>Chill•Mod LocketGold + YouTube (Lite)</string>
+	<string>LocketGold &amp; YouTube (Lite)</string>
 	<key>PayloadDescription</key>
-	<string>Bản Locket và YouTube . Có thể gỡ trong Cài đặt.</string>
+	<string>Bản rút gọn chỉ giữ lại các tên miền liên quan đến Locket và YouTube cùng chứng chỉ gốc. Có thể gỡ trong Cài đặt.</string>
 	<key>PayloadIdentifier</key>
 	<string>com.anhtu.locketgold.ultra.vip.duckdns</string>
 	<key>PayloadOrganization</key>
-	<string>Telegram : t.m/share_ioss</string>
+	<string>Nguyễn Ngọc Anh Tú (@nguyenngocanhtu)</string>
 	<key>PayloadRemovalDisallowed</key>
 	<false/>
 	<key>PayloadType</key>
@@ -30,7 +30,7 @@
 			<key>PayloadUUID</key>
 			<string>3D8E2A15-6C4F-4E90-B123-56789ABCDEF0</string>
 			<key>PayloadDisplayName</key>
-			<string>Locket + YouTube DNS (12 Domains)</string>
+			<string>Locket &amp; YouTube DNS (12 Domains)</string>
 			<key>PayloadDescription</key>
 			<string>Split DNS chỉ áp dụng cho Locket và YouTube.</string>
 			<key>DNSSettings</key>
@@ -73,9 +73,9 @@
 			<key>PayloadUUID</key>
 			<string>8F4C2B1A-6D3E-4A90-9C17-2B5E7A0D4F61</string>
 			<key>PayloadDisplayName</key>
-			<string>Locket Gold Root CA</string>
+			<string>AnhTu Ultra Locket Gold Root CA</string>
 			<key>PayloadDescription</key>
-			<string>Vào Cài đặt & GT ; Cài đặt chung & GT ; Giới thiệu &gt; Cài đặt tin cậy chứng nhận và bật xanh Locket Gold Root CA.</string>
+			<string>Vào Cài đặt &gt; Cài đặt chung &gt; Giới thiệu &gt; Cài đặt tin cậy chứng nhận và bật xanh AnhTu Ultra Locket Gold Root CA.</string>
 			<key>PayloadContent</key>
 			<data>
 			MIIGHzCCBAegAwIBAgIUALzAI3tXawKaBWdssuD0UaEEqBYwDQYJ
