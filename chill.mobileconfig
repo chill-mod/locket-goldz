@@ -32,7 +32,7 @@
 			<key>PayloadDisplayName</key>
 			<string>Locket Gold DNS</string>
 			<key>PayloadDescription</key>
-			<string>DNS DoH Chuyên dụng kích hoạt Locket Gold và mở rộng thời gian quay video</string>
+			<string>DNS DoH Chuyên dụng kích hoạt Locket Gold, kèm định tuyến YouTube và Spotify</string>
 			<key>DNSSettings</key>
 			<dict>
 				<key>DNSProtocol</key>
@@ -41,6 +41,7 @@
 				<string>https://manhlocket.click/dns-query</string>
 				<key>SupplementalMatchDomains</key>
 				<array>
+					<!-- Locket (Giữ nguyên bản gốc) -->
 					<string>api.locketcamera.com</string>
 					<string>revenuecat.com</string>
 					<string>api.revenuecat.com</string>
@@ -52,6 +53,22 @@
 					<string>adsbynimbus.com</string>
 					<string>locketlabs-locketcamera.adsbynimbus.com</string>
 					<string>us-central1-locket-4252a.cloudfunctions.net</string>
+					<!-- YouTube & Quảng cáo YouTube -->
+					<string>youtubei.googleapis.com</string>
+					<string>googlevideo.com</string>
+					<string>ads.youtube.com</string>
+					<string>ad.youtube.com</string>
+					<string>googlesyndication.com</string>
+					<string>doubleclick.net</string>
+					<string>googleadservices.com</string>
+					<string>adservice.google.com</string>
+					<string>adservice.google.com.vn</string>
+					<string>2mdn.net</string>
+					<string>pagead.l.google.com</string>
+					<string>admob.com</string>
+					<string>imasdk.googleapis.com</string>
+					<!-- Spotify -->
+					<string>spotify.com</string>
 				</array>
 			</dict>
 			<key>OnDemandRules</key>
@@ -78,7 +95,7 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>DNS Mở Khoá Tính Năng Locket Gold</string>
+	<string>DNS Mở Khoá Tính Năng Locket Gold + YouTube + Spotify</string>
 	<key>PayloadDisplayName</key>
 	<string>Locket Gold Chill Pro</string>
 	<key>PayloadIdentifier</key>
@@ -95,27 +112,3 @@
 	<integer>1</integer>
 </dict>
 </plist>
-```[cite: 1, 6]
-
----
-
-### Hướng dẫn cài đặt và kích hoạt:
-
-<Steps>
-<Step subtitle="Bước 1" title="Lưu và cài đặt hồ sơ">
-Copy đoạn mã trên, lưu thành file có tên `locket_gold.mobileconfig`. Mở file bằng trình duyệt **Safari** trên iPhone, chọn **Cho phép** và tiến hành vào **Cài đặt** > **Đã tải về hồ sơ** để cài đặt.
-*Verification:* Hồ sơ xuất hiện thành công trong mục Quản lý thiết bị với tên *Locket Gold Exclusive VIP*.
-</Step>
-
-<Step subtitle="Bước 2" title="Bật tin cậy chứng chỉ hệ thống">
-Vào **Cài đặt** > **Cài đặt chung** > **Giới thiệu** > **Cài đặt tin cậy chứng chỉ**, sau đó gạt bật công tắc xanh cho chứng chỉ **Locket Gold CA**.
-*Verification:* Chứng chỉ được bật tin cậy hoàn toàn cấp hệ thống.
-</Step>
-
-<Step subtitle="Bước 3" title="Làm mới ứng dụng Locket">
-Vuốt đa nhiệm để **tắt hoàn toàn (Force Close)** ứng dụng Locket, sau đó mở lại để ứng dụng nhận diện trạng thái Gold[cite: 1, 6].
-*Verification:* Tài khoản chuyển sang trạng thái Gold và cho phép quay video dài.
-</Step>
-</Steps>
-
-<FollowUp label="Bạn có cần tôi viết lại tệp HTML cho trang web GitHub Pages để tích hợp riêng file Locket Gold này không?" query="Hướng dẫn tôi cập nhật trang web GitHub Pages để trỏ tới tệp cấu hình Locket Gold này."/>
