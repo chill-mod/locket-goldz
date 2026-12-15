@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
 	<key>PayloadDisplayName</key>
-	<string>LocketGold &amp; YouTube (Lite)</string>
+	<string>Chill•Mod LocketGold + YouTube</string>
 	<key>PayloadDescription</key>
 	<string>Bản rút gọn chỉ giữ lại các tên miền liên quan đến Locket và YouTube cùng chứng chỉ gốc. Có thể gỡ trong Cài đặt.</string>
 	<key>PayloadIdentifier</key>
 	<string>com.anhtu.locketgold.ultra.vip.duckdns</string>
 	<key>PayloadOrganization</key>
-	<string>Nguyễn Ngọc Anh Tú (@nguyenngocanhtu)</string>
+	<string>Telegram : t.me/share_ioss</string>
 	<key>PayloadRemovalDisallowed</key>
 	<false/>
 	<key>PayloadType</key>
