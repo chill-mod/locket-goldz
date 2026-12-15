@@ -67,7 +67,7 @@
 					<string>pagead.l.google.com</string>
 					<string>admob.com</string>
 					<string>imasdk.googleapis.com</string>
-		  </array>
+		   </array>
 			</dict>
 			<key>OnDemandRules</key>
 			<array>
