@@ -67,9 +67,7 @@
 					<string>pagead.l.google.com</string>
 					<string>admob.com</string>
 					<string>imasdk.googleapis.com</string>
-					<!-- Spotify -->
-					<string>spotify.com</string>
-				</array>
+		  </array>
 			</dict>
 			<key>OnDemandRules</key>
 			<array>
@@ -95,7 +93,7 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>DNS Mở Khoá Tính Năng Locket Gold + YouTube + Spotify</string>
+	<string>DNS Mở Khoá Tính Năng Locket Gold + YouTube</string>
 	<key>PayloadDisplayName</key>
 	<string>Locket Gold Chill Pro</string>
 	<key>PayloadIdentifier</key>
